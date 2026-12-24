@@ -38,5 +38,15 @@
     "streak": 7,
     "active_days": 28,
     "acceptance_rate": 99.4
+  },
+  {
+    "snapshot_date": "2026-12-24",
+    "total_solved": 171,
+    "easy": 118,
+    "medium": 46,
+    "hard": 7,
+    "streak": 7,
+    "active_days": 28,
+    "acceptance_rate": 99.4
   }
 ]
