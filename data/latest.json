@@ -7,9 +7,9 @@
   "accepted_submissions": 171,
   "total_submissions": 172,
   "acceptance_rate": 99.4,
-  "ranking": 1063248,
+  "ranking": 1063640,
   "streak": 7,
-  "active_days": 28,
+  "active_days": 29,
   "calendar": {
     "1783728000": 6,
     "1783814400": 9,
@@ -38,9 +38,10 @@
     "1796860800": 14,
     "1797120000": 1,
     "1797206400": 11,
-    "1797465600": 1
+    "1797465600": 1,
+    "1798156800": 4
   },
-  "fetched_at": "2026-12-25T06:09:07+00:00",
+  "fetched_at": "2026-12-26T05:58:37+00:00",
   "year": 2026,
-  "snapshot_date": "2026-12-25"
+  "snapshot_date": "2026-12-26"
 }
