@@ -118,5 +118,15 @@
     "streak": 7,
     "active_days": 29,
     "acceptance_rate": 99.4
+  },
+  {
+    "snapshot_date": "2027-01-01",
+    "total_solved": 171,
+    "easy": 118,
+    "medium": 46,
+    "hard": 7,
+    "streak": 0,
+    "active_days": 0,
+    "acceptance_rate": 99.4
   }
 ]
