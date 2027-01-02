@@ -1,17 +1,20 @@
 {
   "username": "VARNIKHA_SRI",
-  "easy": 118,
-  "medium": 46,
+  "easy": 120,
+  "medium": 48,
   "hard": 7,
-  "total_solved": 171,
-  "accepted_submissions": 171,
-  "total_submissions": 172,
+  "total_solved": 175,
+  "accepted_submissions": 175,
+  "total_submissions": 176,
   "acceptance_rate": 99.4,
-  "ranking": 1066532,
-  "streak": 0,
-  "active_days": 0,
-  "calendar": {},
-  "fetched_at": "2027-01-01T07:00:02+00:00",
+  "ranking": 1066891,
+  "streak": 2,
+  "active_days": 2,
+  "calendar": {
+    "1798761600": 6,
+    "1798848000": 1
+  },
+  "fetched_at": "2027-01-02T06:29:40+00:00",
   "year": 2027,
-  "snapshot_date": "2027-01-01"
+  "snapshot_date": "2027-01-02"
 }
